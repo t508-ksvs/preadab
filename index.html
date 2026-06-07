@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英語詞彙形態學互動特訓</title>
+    <!-- 引入 Tailwind CSS (快速響應式排版) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome 圖示 -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #f8fafc; }
+        .gradient-text {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* 隱藏捲軸但保持可滑動 */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+    </style>
+</head>
+<body class="text-slate-800 antialiased relative">
+
+    <!-- 導覽列 -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="font-bold text-xl text-blue-900 flex items-center gap-2">
+                <i class="fas fa-brain text-blue-600"></i> 字首核心解碼
+            </div>
+            <div class="hidden sm:flex gap-4 text-sm font-medium">
+                <a href="#ad-section" class="text-blue-600 hover:text-blue-800 transition">ad- 家族</a>
+                <a href="#ab-section" class="text-orange-600 hover:text-orange-800 transition">ab- 家族</a>
+                <a href="#blindspot-section" class="text-purple-600 hover:text-purple-800 transition">盲點解析</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 標題橫幅 (Z-Pattern 引導) -->
+    <header class="bg-gradient-to-br from-slate-900 to-blue-900 text-white py-16 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-3xl md:text-5xl font-black mb-4 tracking-wider leading-tight">
+                英語詞彙形態學<span class="text-blue-400">特訓講義</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 font-light mb-8">
+                🎯 聚焦核心字首 <span class="font-mono font-bold text-white">ad-</span> (朝向/附著) 與 <span class="font-mono font-bold text-white">ab-</span> (遠離/抽離) 的一秒辨析策略
+            </p>
+            <div class="flex justify-center gap-4 flex-wrap">
+                <a href="#ad-section" class="bg-blue-600 hover:bg-blue-500 text-white px-6 py-3 rounded-full font-bold shadow-lg transition flex items-center gap-2">
+                    <i class="fas fa-arrow-right-to-bracket"></i> 進入 ad- 訓練
+                </a>
+                <a href="#ab-section" class="bg-orange-600 hover:bg-orange-500 text-white px-6 py-3 rounded-full font-bold shadow-lg transition flex items-center gap-2">
+                    <i class="fas fa-person-walking-arrow-right"></i> 進入 ab- 訓練
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-10 space-y-20">
+
+        <!-- 區塊一：ad- 家族 -->
+        <section id="ad-section" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6 border-b-2 border-blue-200 pb-2">
+                <i class="fas fa-bullseye text-3xl text-blue-600"></i>
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-800">字首 <span class="text-blue-600 font-mono">ad-</span> 家族</h2>
+            </div>
+            
+            <div class="bg-blue-50 border-l-4 border-blue-500 p-5 rounded-r-xl mb-8 shadow-sm">
+                <h3 class="font-bold text-blue-900 mb-2"><i class="fas fa-lightbulb text-yellow-500"></i> 專屬記憶 Hook：向內、靠近與附著</h3>
+                <ul class="list-disc list-inside text-slate-700 ml-4 space-y-1">
+                    <li><strong>圖像口訣：</strong>把 <code class="bg-white px-1 rounded text-blue-700">ad-</code> 聯想成數學的 <strong>Add（增加、加上去）</strong>。</li>
+                    <li><strong>視覺畫面：</strong>想像一支箭頭<strong>「朝向 (to)」</strong>靶心射過去，或是把貼紙強烈<strong>「附著」</strong>的動態力量。</li>
+                    <li><strong>變色龍特性：</strong>當遇到不同字母時，會同化變成 <code class="bg-white px-1 rounded">ac-</code>, <code class="bg-white px-1 rounded">ap-</code>, <code class="bg-white px-1 rounded">at-</code> 等雙子音。</li>
+                </ul>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-700 mb-4">📚 統測高頻單字</h3>
+            <div id="ad-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+                <!-- JS 動態生成卡片 -->
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-700 mb-4"><i class="fas fa-flask text-teal-600"></i> PVQC (化學/專業) 詞彙</h3>
+            <div id="ad-pvqc-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- JS 動態生成卡片 -->
+            </div>
+        </section>
+
+        <!-- 區塊二：ab- 家族 -->
+        <section id="ab-section" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6 border-b-2 border-orange-200 pb-2">
+                <i class="fas fa-door-open text-3xl text-orange-600"></i>
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-800">字首 <span class="text-orange-600 font-mono">ab-</span> 家族</h2>
+            </div>
+            
+            <div class="bg-orange-50 border-l-4 border-orange-500 p-5 rounded-r-xl mb-8 shadow-sm">
+                <h3 class="font-bold text-orange-900 mb-2"><i class="fas fa-lightbulb text-yellow-500"></i> 專屬記憶 Hook：遠離、相反與抽離</h3>
+                <ul class="list-disc list-inside text-slate-700 ml-4 space-y-1">
+                    <li><strong>圖像口訣：</strong>把 <code class="bg-white px-1 rounded text-orange-700">ab-</code> 唸作 <strong>"A-Bye"（轉身說再見）</strong>。</li>
+                    <li><strong>視覺畫面：</strong>想像一個人揮手說 Bye-bye，然後轉身<strong>「遠離 (away)」</strong>，或是將某塊物質強制<strong>「剝離」</strong>。</li>
+                    <li><strong>分身形態：</strong>為了發音順暢，會變成 <code class="bg-white px-1 rounded">ab-</code>, <code class="bg-white px-1 rounded">abs-</code>, 或極簡版的 <code class="bg-white px-1 rounded">a-</code>。</li>
+                </ul>
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-700 mb-4">📚 統測高頻單字</h3>
+            <div id="ab-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+                <!-- JS 動態生成卡片 -->
+            </div>
+
+            <h3 class="text-xl font-bold text-slate-700 mb-4"><i class="fas fa-flask text-teal-600"></i> PVQC (物理/化學) 詞彙</h3>
+            <div id="ab-pvqc-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- JS 動態生成卡片 -->
+            </div>
+        </section>
+
+        <!-- 區塊三：盲點解析 (互動體驗) -->
+        <section id="blindspot-section" class="scroll-mt-20 bg-slate-900 rounded-3xl p-6 md:p-10 text-white shadow-2xl relative overflow-hidden">
+            <!-- 裝飾背景 -->
+            <div class="absolute top-0 right-0 -mt-10 -mr-10 text-slate-800 opacity-50">
+                <i class="fas fa-search text-9xl"></i>
+            </div>
+
+            <div class="relative z-10">
+                <h2 class="text-2xl md:text-4xl font-bold text-yellow-400 mb-2">⚠️ 形態學核心盲點解析</h2>
+                <p class="text-slate-300 mb-8">透過「手遮法（切西瓜法）」，一秒辨別戴著相同面具的雙胞胎字首！<br><span class="text-yellow-300 font-bold">👉 請用滑鼠移至下方大字的 a 上方（手機請點按），體驗遮住字首的效果！</span></p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- 互動卡片 1 -->
+                    <div class="bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-red-500 transition-colors">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-red-400"><i class="fas fa-xmark-circle"></i> 演員一號：否定型</h3>
+                            <span class="bg-red-900 text-red-200 text-xs px-2 py-1 rounded font-bold">Not / Without</span>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 h-10">任務是在原單字前打一個大叉叉。遮住 a 後，剩下的是「本來就認識的完整單字」。</p>
+                        
+                        <!-- 互動區 -->
+                        <div class="bg-slate-950 rounded-lg p-6 text-center select-none">
+                            <div class="text-4xl md:text-5xl font-mono font-bold tracking-widest group cursor-pointer inline-block">
+                                <span class="text-red-500 transition-opacity duration-300 group-hover:opacity-10 group-active:opacity-10" title="遮住我！">a</span><span class="text-slate-200 transition-colors duration-300 group-hover:text-green-400 group-active:text-green-400">typical</span>
+                            </div>
+                            <div class="mt-4 h-12">
+                                <p class="text-slate-500 text-sm transition-all duration-300 opacity-100 group-hover:opacity-0 group-active:opacity-0">【非】典型的</p>
+                                <p class="text-green-400 text-sm font-bold transition-all duration-300 opacity-0 -mt-5 group-hover:opacity-100 group-active:opacity-100">看！剩下 typical (典型的) 是完整單字！</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 互動卡片 2 -->
+                    <div class="bg-slate-800 rounded-xl p-6 border border-slate-700 hover:border-orange-500 transition-colors">
+                        <div class="flex justify-between items-start mb-4">
+                            <h3 class="text-xl font-bold text-orange-400"><i class="fas fa-person-walking-arrow-right"></i> 演員二號：方向型</h3>
+                            <span class="bg-orange-900 text-orange-200 text-xs px-2 py-1 rounded font-bold">Away / 轉身走</span>
+                        </div>
+                        <p class="text-sm text-slate-400 mb-6 h-10">帶有物理方向感。遮住 a 後，剩下的是「無法自己獨立運作的奇怪字根」。</p>
+                        
+                        <!-- 互動區 -->
+                        <div class="bg-slate-950 rounded-lg p-6 text-center select-none">
+                            <div class="text-4xl md:text-5xl font-mono font-bold tracking-widest group cursor-pointer inline-block">
+                                <span class="text-orange-500 transition-opacity duration-300 group-hover:opacity-10 group-active:opacity-10" title="遮住我！">a</span><span class="text-slate-200 transition-colors duration-300 group-hover:text-yellow-400 group-active:text-yellow-400">vert</span>
+                            </div>
+                            <div class="mt-4 h-12">
+                                <p class="text-slate-500 text-sm transition-all duration-300 opacity-100 group-hover:opacity-0 group-active:opacity-0">避開 / 轉開</p>
+                                <p class="text-yellow-400 text-sm font-bold transition-all duration-300 opacity-0 -mt-5 group-hover:opacity-100 group-active:opacity-100">看！只剩 vert (轉動)，不是獨立單字！</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="bg-slate-200 text-center py-6 text-slate-500 text-sm mt-10">
+        <p>英語詞彙形態學互動講義 © 2026 | Designed for Vocational & PVQC Students</p>
+    </footer>
+
+    <!-- JavaScript 動態生成內容與語音功能 -->
+    <script>
+        // 語音發音功能 (Web Speech API)
+        function speakWord(word) {
+            if ('speechSynthesis' in window) {
+                // 先取消正在播放的語音
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(word);
+                utterance.lang = 'en-US';
+                utterance.rate = 0.85; // 稍微放慢速度適合學生聆聽
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert('抱歉，您的瀏覽器不支援語音發音功能。');
+            }
+        }
+
+        // 單字資料庫
+        const vocabularyData = {
+            ad: [
+                { word: 'advantage', prefix: 'ad- (向)', root: 'vantage (前方)', meaning: '優勢 (n.)', logic: '一直朝前方走在所有人前面，搶佔先機。' },
+                { word: 'admit', prefix: 'ad- (向)', root: 'mit (送出)', meaning: '承認/允許進入 (v.)', logic: '把某人或某個事實主動「送進來」大門內。' },
+                { word: 'adapt', prefix: 'ad- (去)', root: 'apt (適合的)', meaning: '適應/調整 (v.)', logic: '主動朝向目標，改變自身「去適合」新環境。' },
+                { word: 'adopt', prefix: 'ad- (去)', root: 'opt (選擇)', meaning: '採用/領養 (v.)', logic: '走向前去做出「選擇」，並將其納為己有。' },
+                { word: 'addict', prefix: 'ad- (去)', root: 'dict (說)', meaning: '使沉迷/上癮 (v./n.)', logic: '對某個東西一直「去說」，身心陷入無法自拔。' },
+                { word: 'attract', prefix: 'at- (朝向)', root: 'tract (拉)', meaning: '吸引 (v.)', logic: '同化變形。力量是將別人的目光「拉向」自己。' },
+                { word: 'appreciate', prefix: 'ap- (朝向)', root: 'preci (價值)', meaning: '欣賞/感激 (v.)', logic: '同化變形。去給予應有的「價值」，看見其美好。' },
+                { word: 'appoint', prefix: 'ap- (朝向)', root: 'point (指/點)', meaning: '指派/任命 (v.)', logic: '手指直接「朝向」某人，把具體任務扣在他身上。' },
+                { word: 'approach', prefix: 'ap- (朝向)', root: 'proach (接近)', meaning: '接近/途徑 (v./n.)', logic: '雙腳一步步「朝向」目標走過去。' },
+                { word: 'assist', prefix: 'as- (去)', root: 'sist (站立)', meaning: '協助 (v.)', logic: '同化變形。主動走過去「站在」需要幫助的人身旁。' },
+                { word: 'allocate', prefix: 'al- (去)', root: 'locate (放置)', meaning: '分配 (v.)', logic: '同化變形。把資源「去放到」指定的各個位置。' },
+                { word: 'acknowledge', prefix: 'ac- (去)', root: 'knowledge (認得)', meaning: '承認/認可 (v.)', logic: '同化變形。主動「去知道」並公開點頭接受某一事實。' },
+                { word: 'accustom', prefix: 'ac- (去)', root: 'custom (習俗)', meaning: '使習慣 (v.)', logic: '同化變形。讓自己「去融入」某種長期建立的常軌。' },
+            ],
+            ad_pvqc: [
+                { word: 'addition', prefix: 'ad- (加上)', root: 'dit + ion', meaning: '加成作用 (n.)', logic: '化學：反應物分子朝主體分子附著並結合進去。' },
+                { word: 'adhesive', prefix: 'ad- (附著)', root: 'hes + ive', meaning: '黏合劑 (n.)', logic: '工業：使兩物體表面產生強烈「附著」的化學物質。' }
+            ],
+            ab: [
+                { word: 'abnormal', prefix: 'ab- (遠離)', root: 'normal (正常)', meaning: '異常的 (adj.)', logic: '完全軌道偏離，軌跡「遠離了正常的標準」。' },
+                { word: 'abuse', prefix: 'ab- (偏離)', root: 'use (使用)', meaning: '濫用/虐待 (v./n.)', logic: '「偏離了正確、合法的正常使用」。' },
+                { word: 'abduct', prefix: 'ab- (遠離)', root: 'duct (引導)', meaning: '誘拐/綁架 (v.)', logic: '用力量把人「引導並帶離」原本安全的地方。' },
+                { word: 'absorb', prefix: 'ab- (離/去)', root: 'sorb (吸入)', meaning: '吸收 (v.)', logic: '把液體或知識從外部「徹底吸走並脫離表面」。' },
+                { word: 'abject', prefix: 'ab- (遠離)', root: 'ject (丟擲)', meaning: '可憐/卑劣的 (adj.)', logic: '像垃圾一樣被「遠遠拋棄在一旁」、無人理會。' },
+                { word: 'abstract', prefix: 'abs- (遠離)', root: 'tract (拉扯)', meaning: '抽象的/摘要 (adj./n.)', logic: '將概念從一堆具體的現實事物中「拉扯、抽離出來」。' },
+                { word: 'absent', prefix: 'abs- (遠離)', root: 'ent (存在)', meaning: '缺席的 (adj.)', logic: '身體「遠離了應該存在的現場」。' },
+                { word: 'abscond', prefix: 'abs- (遠離)', root: 'cond (藏匿)', meaning: '潛逃 (v.)', logic: '犯錯後「遠遠地離開並把自己隱藏起來」。' },
+                { word: 'avert', prefix: 'a- (遠離)', root: 'vert (旋轉)', meaning: '避開/防止 (v.)', logic: '看到危險時，趕快把方向盤或視線「轉開、避開」。' },
+                { word: 'avocation', prefix: 'a- (遠離)', root: 'vocation (正職)', meaning: '業餘愛好 (n.)', logic: '「遠離你的正職召喚」，在下班後去做的興趣消遣。' }
+            ],
+            ab_pvqc: [
+                { word: 'absolute', prefix: 'ab- (遠離)', root: 'solute (鬆開)', meaning: '絕對的 (adj.)', logic: '物理/化學："Absolute zero" (絕對零度)，完全脫離熱運動極限狀態。' }
+            ]
+        };
+
+        // 生成卡片 HTML 的函數
+        function generateCards(dataArray, themeColor) {
+            const colors = {
+                blue: { border: 'border-blue-500', textTitle: 'text-blue-900', bgPrefix: 'bg-blue-100', textPrefix: 'text-blue-800', btnHover: 'hover:bg-blue-100', btnText: 'text-blue-500' },
+                orange: { border: 'border-orange-500', textTitle: 'text-orange-900', bgPrefix: 'bg-orange-100', textPrefix: 'text-orange-800', btnHover: 'hover:bg-orange-100', btnText: 'text-orange-500' },
+                teal: { border: 'border-teal-500', textTitle: 'text-teal-900', bgPrefix: 'bg-teal-100', textPrefix: 'text-teal-800', btnHover: 'hover:bg-teal-100', btnText: 'text-teal-500' }
+            };
+            const c = colors[themeColor];
+
+            return dataArray.map(item => `
+                <div class="bg-white rounded-xl shadow-sm border border-slate-200 border-l-4 ${c.border} p-5 hover:shadow-md transition-shadow relative group">
+                    <div class="flex justify-between items-start mb-3">
+                        <div>
+                            <h4 class="text-xl font-bold ${c.textTitle} font-mono tracking-tight">${item.word}</h4>
+                            <span class="text-sm font-semibold text-slate-600">${item.meaning}</span>
+                        </div>
+                        <button onclick="speakWord('${item.word}')" class="${c.btnText} ${c.btnHover} p-2 rounded-full focus:outline-none transition-colors" title="聽發音">
+                            <i class="fas fa-volume-up text-lg"></i>
+                        </button>
+                    </div>
+                    <div class="mb-3 flex flex-wrap gap-1">
+                        <span class="text-xs font-mono ${c.bgPrefix} ${c.textPrefix} px-2 py-1 rounded shadow-sm">${item.prefix}</span>
+                        <span class="text-xs font-mono bg-slate-100 text-slate-600 px-2 py-1 rounded shadow-sm">+ ${item.root}</span>
+                    </div>
+                    <p class="text-sm text-slate-600 leading-relaxed">${item.logic}</p>
+                </div>
+            `).join('');
+        }
+
+        // 渲染資料到 DOM
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('ad-grid').innerHTML = generateCards(vocabularyData.ad, 'blue');
+            document.getElementById('ad-pvqc-grid').innerHTML = generateCards(vocabularyData.ad_pvqc, 'teal');
+            document.getElementById('ab-grid').innerHTML = generateCards(vocabularyData.ab, 'orange');
+            document.getElementById('ab-pvqc-grid').innerHTML = generateCards(vocabularyData.ab_pvqc, 'teal');
+        });
+    </script>
+</body>
+</html>
